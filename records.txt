@@ -1,0 +1,6 @@
+Amina;standard;completed;45000;HTL-101
+Daniyar;deluxe;booked;78000;HTL-102
+Sara;suite;cancelled;120000;HTL-103
+Timur;standard;checked-in;50000;HTL-104
+Madina;deluxe;completed;82000;HTL-105
+Aliya;suite;booked;40000.0;HTL-107

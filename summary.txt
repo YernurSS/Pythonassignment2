@@ -1,0 +1,6 @@
+Topic: Hotel bookings
+Unit: KZT
+Number of records: 5
+Total value: 375000.0 KZT
+Smallest value: 45000.0 KZT
+Largest value: 120000.0 KZT
